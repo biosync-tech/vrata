@@ -1,0 +1,144 @@
+{
+  "identifier" : "F7A1B2C3-D4E5-6F78-9A0B-C1D2E3F4A5B6",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6742344206",
+    "_developerTeamID" : "DEVELOPMENT_TEAM",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21514616",
+      "localizations" : [
+        {
+          "description" : "Unlock all Vrata premium features",
+          "displayName" : "Vrata Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "name" : "Vrata Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "29.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "B1C2D3E4-F5A6-7890-BCDE-123456789001",
+          "introductoryOffer" : {
+            "displayPrice" : "0",
+            "internalID" : "FREE_TRIAL_ANNUAL",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
+            {
+              "description" : "Full access to all Vrata features, billed annually",
+              "displayName" : "Vrata Pro Annual",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.biosync.vrata.premium.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Vrata Pro Annual",
+          "subscriptionGroupID" : "21514616",
+          "type" : "RecurringSubscription",
+          "winBackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "2.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "D1E2F3A4-B5C6-7890-DEFA-123456789002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Full access to all Vrata features, billed monthly",
+              "displayName" : "Vrata Pro Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.biosync.vrata.premium.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Vrata Pro Monthly",
+          "subscriptionGroupID" : "21514616",
+          "type" : "RecurringSubscription",
+          "winBackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
